@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "zombieimprovements",
+  "version": "1.0.5+1.20.1-unofficial.1",
+  "name": "Zombie Improvements (UNOFFICIAL)",
+  "description": "Improves zombie leader and reinforcement mechanics and fixes a few bugs",
+  "authors": [
+    "pajic"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.pajic.zombieimprovements.Main"
+    ],
+    "modmenu": [
+      "me.pajic.zombieimprovements.config.Menu"
+    ]
+  },
+  "mixins": [
+    "zombieimprovements.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.20.1",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "java": ">=17",
+    "cloth-config": ">=11.1.136"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

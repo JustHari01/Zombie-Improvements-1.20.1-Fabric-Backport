@@ -1,0 +1,8 @@
+{
+  "text.autoconfig.zombieimprovements.title": "Mod Configuration",
+  "text.autoconfig.zombieimprovements.option.leaderRedAura": "Red aura on leaders",
+  "text.autoconfig.zombieimprovements.option.reinforcementSpawnSounds": "Reinforcement sounds",
+  "text.autoconfig.zombieimprovements.option.onlyLeaderSpawnsReinforcements": "Only leaders can call reinforcements",
+  "text.autoconfig.zombieimprovements.option.noLeaderFromSpawners": "Spawners can't spawn leaders",
+  "text.autoconfig.zombieimprovements.option.noReinforcementsFromSpawners": "Zombies from spawners can't call reinforcements"
+}
